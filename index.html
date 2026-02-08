@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Madamji ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --love-pink: #ffafbd;
+            --deep-rose: #ff4d6d;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: #a31616;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .phone-screen {
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 30px;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            color: rgba(255, 77, 109, 0.5);
+            font-size: 20px;
+            animation: float 6s linear infinite;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        .slide {
+            display: none;
+            width: 100%;
+            z-index: 10;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .slide.active { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .main-img {
+            width: 85%;
+            max-width: 300px;
+            margin-bottom: 20px;
+            mix-blend-mode: multiply; /* Fixes Lotte, KitKat, Gems */
+        }
+
+        /* SPECIAL FIX FOR THE 5 STAR CHECKERS */
+        .fivestar-fix {
+            width: 85%;
+            max-width: 280px;
+            height: auto;
+            border-radius: 15px;
+            /* This helps hide the grey checkers */
+            filter: contrast(1.1) brightness(1.1);
+            background: white; 
+            padding: 10px;
+            box-shadow: 0 10px 25px rgba(216, 27, 96, 0.2);
+            margin-bottom: 20px;
+        }
+
+        .rabbit-img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        h2 { font-family: 'Dancing Script', cursive; font-size: 2.2rem; color: #5a382d; margin-bottom: 10px; }
+        p { font-weight: 600; color: var(--deep-rose); font-size: 1.1rem; }
+
+        .letter-box {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 20px;
+            border: 2px dashed var(--deep-rose);
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+            line-height: 1.4;
+            color: #5a382d;
+            margin-bottom: 15px;
+        }
+
+        .insta-tag {
+            background: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 800;
+            color: var(--deep-rose);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .click-btn {
+            position: absolute;
+            bottom: 40px;
+            background: var(--deep-rose);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(255, 77, 109, 0.4);
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+<div class="phone-screen" id="bg">
+    <div class="slide active" id="s1">
+        <img src="2247.jpg" class="rabbit-img">
+        <h2>I ate ur chocolate otw...</h2>
+        <p>HAPPY CHOCOLATE DAY 🍫</p>
+    </div>
+
+    <div class="slide" id="s2">
+        <img src="2219.png" class="main-img">
+        <h2>Hey my ❤️</h2>
+        <p>You're my Lotte Choco Pie!</p>
+    </div>
+
+    <div class="slide" id="s3">
+        <img src="2220.jpg" class="main-img">
+        <h2>You make my heart go...</h2>
+        <p>KitKat (Skip a beat) 💓</p>
+    </div>
+
+    <div class="slide" id="s4">
+        <img src="2221.jpg" class="main-img">
+        <h2>You are true</h2>
+        <p>GEMS of my life ❤️</p>
+    </div>
+
+    <div class="slide" id="s5">
+        <div style="display:flex; justify-content:center;">
+             <img src="2222.jpg" class="fivestar-fix">
+        </div>
+        <h2 style="margin-top:15px;">I give you</h2>
+        <p>5 STAR for being there ❤️</p>
+    </div>
+
+    <div class="slide" id="s6">
+        <div class="letter-box">
+            "Dear Madamji, You are sweeter than any chocolate in the world. 
+            May your day be filled with as much love and sweetness as you bring to my life!"
+        </div>
+        <h2 style="font-size: 1.8rem;">Happy Chocolate Day!</h2>
+        <div class="insta-tag">@_yaammin</div>
+    </div>
+
+    <button class="click-btn" onclick="next()">NEXT ❤️</button>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.innerHTML = '❤️';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (Math.random() * 2 + 4) + 's';
+        document.getElementById('bg').appendChild(heart);
+        setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 400);
+
+    let step = 1;
+    const total = 6;
+    function next() {
+        document.getElementById(`s${step}`).classList.remove('active');
+        step = (step % total) + 1;
+        document.getElementById(`s${step}`).classList.add('active');
+        const btn = document.querySelector('.click-btn');
+        btn.innerHTML = (step === total) ? "REPLAY ↻" : "NEXT ❤️";
+    }
+</script>
+
+</body>
+</html>
